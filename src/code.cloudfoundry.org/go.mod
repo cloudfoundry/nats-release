@@ -3,9 +3,9 @@ module code.cloudfoundry.org
 go 1.27.3
 
 require (
-	code.cloudfoundry.org/cf-networking-helpers v0.104.0
-	code.cloudfoundry.org/lager/v3 v3.96.0
-	code.cloudfoundry.org/tlsconfig v0.73.0
+	code.cloudfoundry.org/cf-networking-helpers v0.105.0
+	code.cloudfoundry.org/lager/v3 v3.97.0
+	code.cloudfoundry.org/tlsconfig v0.74.0
 	github.com/nats-io/nats.go v1.56.0
 	github.com/onsi/ginkgo/v2 v2.34.0
 	github.com/onsi/gomega v1.44.0
