@@ -1,4 +1,4 @@
-nats-server-gh-release/nats-server-v2.15.3-linux-amd64.tar.gz:
-  size: 7379211
-  object_id: e39c771c-6093-494f-7307-ff63b7b5d117
-  sha: sha256:32e18c1e78d7ef4f86e483070eef3abb2647c3d4d67e29668077c7ad81da0797
+nats-server-gh-release/nats-server-v2.15.4-linux-amd64.tar.gz:
+  size: 7551163
+  object_id: c057a263-2c65-4fd4-429c-c505800af61d
+  sha: sha256:f18e89a0646174fef4eae3ba9f6e8bec96f277657f089f1c2e6b51d3f37b9d85
