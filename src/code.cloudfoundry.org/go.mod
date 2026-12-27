@@ -3,12 +3,12 @@ module code.cloudfoundry.org
 go 1.27.3
 
 require (
-	code.cloudfoundry.org/cf-networking-helpers v0.108.0
-	code.cloudfoundry.org/lager/v3 v3.99.0
-	code.cloudfoundry.org/tlsconfig v0.76.0
+	code.cloudfoundry.org/cf-networking-helpers v0.109.0
+	code.cloudfoundry.org/lager/v3 v3.100.0
+	code.cloudfoundry.org/tlsconfig v0.77.0
 	github.com/nats-io/nats.go v1.56.0
-	github.com/onsi/ginkgo/v2 v2.39.1
-	github.com/onsi/gomega v1.47.1
+	github.com/onsi/ginkgo/v2 v2.40.4
+	github.com/onsi/gomega v1.47.5
 	github.com/tedsuo/ifrit v0.0.0-20260908181113-dd353a7daa27
 )
 
@@ -19,7 +19,7 @@ require (
 	github.com/go-task/slim-sprig/v3 v3.0.0 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
 	github.com/google/go-tpm v0.9.8 // indirect
-	github.com/google/pprof v0.0.0-20261213200306-ca7c90aa472b // indirect
+	github.com/google/pprof v0.0.0-20261226191747-6a9d7e0fa8d5 // indirect
 	github.com/klauspost/compress v1.21.0 // indirect
 	github.com/nats-io/nkeys v0.5.1 // indirect
 	github.com/nats-io/nuid v1.0.1 // indirect
