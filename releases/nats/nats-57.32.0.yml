@@ -1,0 +1,59 @@
+name: nats
+version: 57.32.0
+commit_hash: 8a2a3000
+uncommitted_changes: false
+jobs:
+- name: nats-tls
+  version: b4c12e9cc95efafefd94c3f0064de4269fcdfddb87ebd843006f4136779f225c
+  fingerprint: b4c12e9cc95efafefd94c3f0064de4269fcdfddb87ebd843006f4136779f225c
+  sha1: sha256:b970c401b924fdb0f716ada2d910a9a1ee0b9f598150b3999a762d8dda13a559
+  packages:
+  - nats-server
+  - nats-v2-wrapper
+  - nats-tls-healthcheck
+  - pid_utils
+- name: smoke-tests
+  version: 558ff1c9fbd8c71365ca4edad41f564e863459eb7cc1e7c57a04c7e90ed911a9
+  fingerprint: 558ff1c9fbd8c71365ca4edad41f564e863459eb7cc1e7c57a04c7e90ed911a9
+  sha1: sha256:bb123266ebb7b8f24c863c3f18600901a25ef63eb7affe08c337d42c3a26dc50
+  packages:
+  - nats-smoke
+packages:
+- name: golang-1.27-linux
+  version: a4b9691a812fb7d4d176d4e4f8c781a9eb2184b10c63cb78d6ad113ade19d2dc
+  fingerprint: a4b9691a812fb7d4d176d4e4f8c781a9eb2184b10c63cb78d6ad113ade19d2dc
+  sha1: sha256:25a783cdf574df21e2492aa676282f0907a06db377eca9b73cd7efaf483fff79
+  dependencies: []
+- name: nats-server
+  version: 48beb81d49e4f1c92efaf45bd6f8e0fd42a8b56898d95ad3a7017bda98e24936
+  fingerprint: 48beb81d49e4f1c92efaf45bd6f8e0fd42a8b56898d95ad3a7017bda98e24936
+  sha1: sha256:51ab1d7184285638bbf5e44b892a37c40664327b0d38703b933bcb2397f132d9
+  dependencies: []
+- name: nats-smoke
+  version: 26f948b429ff9bc4b4c49ac6bae03d405178d67b1078389d744c55d70e0ac850
+  fingerprint: 26f948b429ff9bc4b4c49ac6bae03d405178d67b1078389d744c55d70e0ac850
+  sha1: sha256:5afbe1764a275ff457f97259908209f2c241bf9297159856530254a1cc7d82e8
+  dependencies:
+  - golang-1.27-linux
+- name: nats-tls-healthcheck
+  version: 96cc8bb53d25a90ebd5bf3b91e281188ad41011ce704b48028d7979272546ab0
+  fingerprint: 96cc8bb53d25a90ebd5bf3b91e281188ad41011ce704b48028d7979272546ab0
+  sha1: sha256:b876230e23353a8082d02155fbd9f032be19b30a9fc8aeab9a8506840baf5a6f
+  dependencies:
+  - golang-1.27-linux
+- name: nats-v2-wrapper
+  version: 43f7e112aa51c69b5d01ed372d6e795501c904225497616721488fee22a287f3
+  fingerprint: 43f7e112aa51c69b5d01ed372d6e795501c904225497616721488fee22a287f3
+  sha1: sha256:f9db6a4022a93c2eb37dd2d635d41e97324d7e75e3343dea820a3548255cabdb
+  dependencies:
+  - golang-1.27-linux
+- name: pid_utils
+  version: 07f3634e045adb986ae19ccd952e1fbc7e7a629d6c48487697737781da7de56d
+  fingerprint: 07f3634e045adb986ae19ccd952e1fbc7e7a629d6c48487697737781da7de56d
+  sha1: sha256:4c28e5116981edbf8d60a202356ce8174112049f62afb9a9e56999a031db0ae4
+  dependencies: []
+license:
+  version: 03d3298216ff6caa85c599c878020012fbf74adf4ab427407f7585d005b2c4b5
+  fingerprint: 03d3298216ff6caa85c599c878020012fbf74adf4ab427407f7585d005b2c4b5
+  sha1: sha256:2b36f342a58d00279fd1752c08bec85ced5f6b68e474ac99a0c5338770d0bf87
+no_compression: false
